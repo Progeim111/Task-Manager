@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task Manager</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Minu Taskid</h1>
+
+    <form id="taskForm">
+      <input type="text" id="title" placeholder="Sisesta pealkiri" required>
+      <input type="date" id="dueDate" required>
+      <select id="priority">
+        <option value="madal">Madal</option>
+        <option value="tavaline">Keskmine</option>
+        <option value="kõrge">Kõrge</option>
+      </select>
+      <button type="submit">Lisa task</button>
+    </form>
+
+    <div class="filters">
+      <button class="filter-btn active" data-filter="all">Kõik</button>
+      <button class="filter-btn" data-filter="done">Valmis</button>
+      <button class="filter-btn" data-filter="pending">Ootel</button>
+    </div>
+
+    <ul id="taskList"></ul>
+  </div>
+
+  <!-- Modal placeholder -->
+  <div id="editModalContainer"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
